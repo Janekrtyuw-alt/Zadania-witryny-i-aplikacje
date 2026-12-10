@@ -1,0 +1,13 @@
+SELECT idKontynent, nazwa FROM `kontynenty`;
+
+
+SELECT nazwa, wartoscCechy, plik FROM obiekty WHERE panstwo = "Polska";
+
+
+SELECT idObiekt, panstwo, nazwa, wartoscCechy from obiekty WHERE idRodzaj = 10 and idKontynent = 6;
+
+
+INSERT INTO `osiagniecia`(`idObiekt`, `idTurysta`) VALUES ('34','2')
+
+
+SELECT idTurysta, nick from turysci;
